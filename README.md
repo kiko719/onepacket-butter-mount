@@ -5,7 +5,7 @@
 [![prize](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/kiko719/onepacket-butter-mount/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
 
 A single sentence that turns a cheap noodle packet into a bowl worth serving at a restaurant.
-Boil the broth down until it thickens, take the pot off the flame, and swirl in cold butter until the sauce shines and clings to every noodle.
+First, simmer the broth down. Then take the pan off the burner and stir in cold butter until it coats.
 The whole entry fits in 140 characters out of a 180-character limit.
 
 ## How it runs
