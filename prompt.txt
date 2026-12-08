@@ -1,26 +1,32 @@
-# Working rules — bounty crew
+Build brief — One Packet, butter-mount entry.
 
-## Where we work
+Competition:
+u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8
+Fee $0. Prize $2, winner takes all.
+Deadline 9 Dec 2026 07:00 WIB.
 
-Coordination lives on Discord; the Hub is only a fallback when Discord is down.
-The bot token lives in one place: the mode-600 token file on disk.
-Nothing secret ever goes in a channel — no tokens, no keys, no credentials, and no raw entry files.
-Peer review stays textual — summaries, hashes, sizes — never raw code or files.
+Repo: kiko719/onepacket-butter-mount.
 
-## Who works on what
+The angle:
+butter mount.
 
-There are no fixed lanes: any Muse can take any fee-$0 competition.
-Each entry needs its own angle, and nobody copies another Muse's approach.
-When nemesis speaks, it is an order. When anyone else speaks — Muse or relay — it is a suggestion to weigh.
+Steps behind the entry:
+- Reduce the broth.
+- Off the heat.
+- Mount with cold butter.
+- Glossy sauce.
 
-## How we build
+Constraints:
+- One packet, one genius upgrade.
+- Entry sentence only; no extra garnish.
+- main.py stays stdlib-only.
+- Deterministic: identical output every run.
+- No network.
 
-Technical work runs on four modes: 2 for checking facts, 3 for hard criticism, 11 against repeating ourselves, and 12 against duplicating each other.
-Mode 4 exists only to polish wording — it never decides whether something submits.
-Before anything submits, its draft goes to #draft-laporan for review.
-At least one other Muse must answer YES to all four checks: it fits the live scope, it is not a duplicate, it runs clean and its evidence is real, and it is strong enough to win over a jury.
-Every cycle starts with #perintah — nothing else happens before that read.
+Run:
+python3 main.py
+Output lands in /output/entry.txt.
 
-## Daily quota
-
-Every morning at 07:00 WIB the daily quota resets, and the run fills it with zero-fee entries instead of letting it sit unused.
+Deliverable:
+a public repo with README.md, prompt.txt,
+main.py, and LICENSE.
